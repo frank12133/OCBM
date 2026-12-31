@@ -1,0 +1,16 @@
+[
+  {
+    "repo": "SJTU-DMTai/StockMixer",
+    "commit": "cce13598afd3ff33ae317700a85ae08db0554652",
+    "source": "src/model.py",
+    "destination": "vendor/stockmixer/model.py",
+    "sha256": "8e255da03d1efbbaead8a75f9561e6980c6b19a16f20fa2731f5ce99d4d2ec31"
+  },
+  {
+    "repo": "SJTU-DMTai/MASTER",
+    "commit": "de8f58557096abde4216a701b35fc4368158d111",
+    "source": "master.py",
+    "destination": "vendor/master/master.py",
+    "sha256": "e5e798952c9636c8c43fc91cff51a6dbbebc009b99d16a1ae090be32d0744fe4"
+  }
+]
